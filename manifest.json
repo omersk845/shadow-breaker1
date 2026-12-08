@@ -1,14 +1,24 @@
 {
+  "id": "/shadow-breaker1/",
   "name": "Shadow Breaker",
   "short_name": "Shadow Breaker",
   "description": "50-level 2D dark action platformer featuring Chris.",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#06070c",
   "theme_color": "#06070c",
+  "categories": ["games", "action"],
   "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
